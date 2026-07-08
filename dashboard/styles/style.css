@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Base typography and background */
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif !important;
+    background-color: #F6F8FC !important;
+    color: #1E293B !important;
+}
+
+.stApp {
+    background-color: #F6F8FC !important;
+}
+
+/* Hide Default Streamlit Header & Navigation */
+header[data-testid="stHeader"] {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+[data-testid="stSidebarNav"] {
+    display: none !important;
+}
+#MainMenu { visibility: hidden; }
+footer { visibility: hidden; }
+
+/* Sidebar Setup */
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF !important;
+    border-right: 1px solid #E2E8F0 !important;
+}
+[data-testid="stSidebar"] > div:first-child {
+    background-color: #FFFFFF !important;
+}
+
+/* Sidebar Navigation Links */
+div[data-testid="stPageLink-NavLink"] {
+    padding: 10px 14px !important;
+    border-radius: 8px !important;
+    margin-bottom: 4px !important;
+    transition: background-color 0.2s ease, color 0.2s ease !important;
+    background: transparent !important;
+}
+div[data-testid="stPageLink-NavLink"]:hover {
+    background-color: #F1F5F9 !important;
+}
+div[data-testid="stPageLink-NavLink"][data-active="true"] {
+    background-color: #EFF6FF !important;
+    border-left: 3px solid #2563EB !important;
+}
+div[data-testid="stPageLink-NavLink"] p {
+    color: #475569 !important;
+    font-weight: 500 !important;
+    font-size: 0.95rem !important;
+}
+div[data-testid="stPageLink-NavLink"][data-active="true"] p {
+    color: #1D4ED8 !important;
+    font-weight: 600 !important;
+}
+
+/* Custom Containers (Borders) */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #FFFFFF !important;
+    border-radius: 12px !important;
+    padding: 24px !important;
+    border: 1px solid #E2E8F0 !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02) !important;
+    margin-bottom: 24px !important;
+    transition: box-shadow 0.2s ease !important;
+}
+[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Typography Overrides */
+h1, h2, h3, h4, h5, h6 {
+    color: #0F172A !important;
+    font-weight: 600 !important;
+}
+p {
+    color: #475569;
+}
+
+/* Buttons */
+.stButton>button {
+    background-color: #2563EB !important;
+    color: #FFFFFF !important;
+    border-radius: 8px !important;
+    border: none !important;
+    padding: 0.5rem 1rem !important;
+    font-weight: 500 !important;
+    font-size: 0.95rem !important;
+    transition: background-color 0.2s ease !important;
+}
+.stButton>button:hover {
+    background-color: #1D4ED8 !important;
+}
+
+/* File Uploader */
+[data-testid="stFileUploader"] {
+    background: #FFFFFF !important;
+    border: 1px dashed #CBD5E1 !important;
+    border-radius: 12px !important;
+    padding: 24px !important;
+}
+
+/* DataFrames */
+[data-testid="stDataFrame"] {
+    border-radius: 8px !important;
+    border: 1px solid #E2E8F0 !important;
+}
+.dataframe th {
+    background-color: #F8FAFC !important;
+    color: #475569 !important;
+    font-weight: 600;
+    padding: 12px !important;
+}
+.dataframe td {
+    padding: 12px !important;
+    border-bottom: 1px solid #F1F5F9 !important;
+}
