@@ -1,0 +1,13 @@
+streamlit>=1.46.0
+pandas>=2.2.0
+numpy
+plotly>=6.0.0
+matplotlib
+scikit-learn
+statsmodels
+xgboost
+prophet
+joblib
+scipy
+Pillow
+openpyxl
