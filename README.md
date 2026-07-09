@@ -1,34 +1,167 @@
-# 📈 Sales Forecasting & Retail Analytics
+# 📈 Sales Forecasting Analytics Platform
 
-A complete Machine Learning project for retail sales analysis, forecasting, anomaly detection, and demand segmentation using Python.
+A comprehensive Machine Learning and Business Intelligence platform for retail sales forecasting, anomaly detection, customer/product segmentation, and interactive analytics.
 
-This project is being developed as part of an internship project and demonstrates an end-to-end analytics pipeline from data preprocessing to business insights.
-
----
-
-# Features
-
-- Exploratory Data Analysis (EDA)
-- Time Series Decomposition
-- Sales Forecasting
-- Product Category Forecasting
-- Regional Sales Forecasting
-- Anomaly Detection
-  - Isolation Forest
-  - Z-Score Method
-- Forecast Model Comparison
-  - SARIMA
-  - Prophet
-  - XGBoost
-- Product Demand Segmentation using K-Means Clustering (In Progress)
-- Business Insights & Recommendations
-- Streamlit Dashboard (Upcoming)
+Built as part of an internship project, this application demonstrates a complete end-to-end data analytics workflow—from raw data preprocessing and machine learning model development to an interactive web dashboard deployed on Streamlit Community Cloud.
 
 ---
 
-# Project Structure
+# 🌐 Live Demo
 
-```
+# 🌐 Live Demo
+
+<p align="center">
+  <a href="https://salesforecasting-karunya.streamlit.app/">
+    <img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" height="55"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Click the badge above to open the live application.</b>
+</p> 
+
+---
+
+# 📂 GitHub Repository
+
+### https://github.com/karun-16/SalesForecasting_Karunya
+
+---
+
+# 📖 Project Overview
+
+This project analyzes retail sales data to generate meaningful business insights using statistical analysis, machine learning, and interactive visualizations.
+
+The platform enables users to:
+
+- Analyze historical sales
+- Forecast future sales
+- Detect anomalies
+- Segment products based on demand
+- Compare forecasting models
+- Visualize business KPIs
+- Upload custom datasets for exploratory analysis
+
+The project combines Data Science, Machine Learning, and Business Analytics into a modern interactive dashboard.
+
+---
+
+# ✨ Features
+
+## 📊 Executive Dashboard
+
+- Interactive KPI Dashboard
+- Revenue Overview
+- Sales Trends
+- Category Performance
+- Best Performing Forecast Model
+- Executive Business Insights
+
+---
+
+## 📈 Sales Forecasting
+
+Implemented multiple forecasting approaches:
+
+- SARIMA
+- Prophet
+- XGBoost
+
+Includes:
+
+- Monthly Sales Forecast
+- Product Category Forecast
+- Regional Sales Forecast
+- Actual vs Predicted Visualization
+
+---
+
+## 🎯 Product Segmentation
+
+K-Means clustering based product demand analysis.
+
+Features include:
+
+- Customer/Product Segmentation
+- Cluster Distribution
+- Product Summary
+- Demand Analysis
+
+---
+
+## 🚨 Anomaly Detection
+
+Implemented two anomaly detection techniques:
+
+### Isolation Forest
+
+- Automatic anomaly identification
+- Business outlier detection
+
+### Z-Score Method
+
+- Statistical anomaly detection
+- Comparative visualization
+
+---
+
+## 🏆 Model Performance Comparison
+
+Compare forecasting models using:
+
+- MAE
+- RMSE
+- MAPE
+
+Automatically identifies the best-performing forecasting model.
+
+---
+
+## 📁 Custom Dataset Upload
+
+Users can upload their own retail sales CSV files.
+
+The application automatically:
+
+- Reads the dataset
+- Validates the structure
+- Performs preprocessing
+- Generates exploratory analytics
+
+> **Note:** Forecasting and model evaluation currently use the pre-trained models built on the included Superstore dataset. Custom dataset upload currently supports exploratory analysis, with retraining planned as a future enhancement.
+
+---
+
+## 📱 Fully Responsive Dashboard
+
+Optimized for:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile Devices
+
+Built using modern responsive layouts.
+
+---
+
+# 🖼 Dashboard Pages
+
+The application includes:
+
+- 🏠 Landing Page
+- 📊 Executive Dashboard
+- 📈 Forecasting
+- 🎯 Product Segmentation
+- 🚨 Anomaly Detection
+- 🏆 Model Performance
+- ℹ About Project
+
+---
+
+# 📁 Project Structure
+
+```text
 SalesForecasting_Karunya/
 │
 ├── analysis.ipynb
@@ -38,6 +171,8 @@ SalesForecasting_Karunya/
 ├── train.csv
 ├── vgsales.csv
 │
+├── assets/
+│
 ├── charts/
 │   ├── eda/
 │   ├── decomposition/
@@ -46,145 +181,185 @@ SalesForecasting_Karunya/
 │   ├── clustering/
 │   └── dashboard/
 │
-├── outputs/
-└── models/
+├── dashboard/
+│   ├── app.py
+│   ├── components/
+│   ├── pages/
+│   ├── styles/
+│   ├── utils/
+│   ├── data/
+│   ├── models/
+│   └── .streamlit/
+│
+├── models/
+│
+└── outputs/
 ```
 
 ---
 
-# Technologies Used
+# 🤖 Machine Learning Models
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-Learn
-- Statsmodels
-- Prophet
-- XGBoost
-- Jupyter Notebook
-- Streamlit
-
----
-
-# Completed Tasks
-
-## ✅ Task 1
-Exploratory Data Analysis (EDA)
-
-- Data Cleaning
-- Missing Value Analysis
-- Sales Analysis
-- Visualizations
-
----
-
-## ✅ Task 2
-Time Series Decomposition
-
-- Trend
-- Seasonality
-- Residual Analysis
-
----
-
-## ✅ Task 3
-Sales Forecasting
-
-Models Implemented
+## Forecasting
 
 - SARIMA
 - Prophet
 - XGBoost
 
-Performance Comparison
-
-- MAE
-- RMSE
-- MAPE
-
 ---
 
-## ✅ Task 4
-Product Category & Regional Forecasting
-
-- Product Category Forecast
-- Regional Forecast
-- Forecast Visualizations
-- Business Observations
-
----
-
-## ✅ Task 5
-Sales Anomaly Detection
-
-Algorithms
+## Anomaly Detection
 
 - Isolation Forest
 - Z-Score Method
 
-Outputs
-
-- Detected anomalies
-- Comparison table
-- Visualizations
-- Business recommendations
-
 ---
 
-## 🚧 Task 6 (In Progress)
+## Segmentation
 
-Product Demand Segmentation using K-Means Clustering
-
-Completed
-
-- Product aggregation
-- Feature Engineering
-- Feature Scaling
-
-Upcoming
-
-- Elbow Method
 - K-Means Clustering
-- PCA Visualization
-- Cluster Labeling
-- Inventory Recommendations
 
 ---
 
-# Current Progress
+# 📊 Business Analytics
 
-| Task | Status |
-|------|--------|
-| Task 1 | ✅ Completed |
-| Task 2 | ✅ Completed |
-| Task 3 | ✅ Completed |
-| Task 4 | ✅ Completed |
-| Task 5 | ✅ Completed |
-| Task 6 | 🚧 In Progress |
-| Streamlit Dashboard | ⏳ Pending |
+The dashboard provides insights including:
 
----
-
-# Future Work
-
-- Complete Product Demand Segmentation
-- Develop Interactive Streamlit Dashboard
-- Model Deployment
-- Final Documentation
+- Total Sales
+- Average Order Value
+- Highest Sale
+- Lowest Sale
+- Sales Trend
+- Category Revenue
+- Product Segmentation
+- Forecast Accuracy
+- Business Recommendations
 
 ---
 
-# Author
+# 🛠 Technologies Used
+
+### Programming
+
+- Python
+
+### Data Analysis
+
+- Pandas
+- NumPy
+
+### Machine Learning
+
+- Scikit-Learn
+- XGBoost
+- Prophet
+- Statsmodels
+
+### Visualization
+
+- Plotly
+- Matplotlib
+
+### Dashboard
+
+- Streamlit
+
+### Development
+
+- Jupyter Notebook
+
+---
+
+# 🚀 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/karun-16/SalesForecasting_Karunya.git
+```
+
+Navigate into the project
+
+```bash
+cd SalesForecasting_Karunya
+```
+
+Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application
+
+```bash
+streamlit run dashboard/app.py
+```
+
+---
+
+# 📌 Project Workflow
+
+1. Data Collection
+2. Data Cleaning
+3. Exploratory Data Analysis
+4. Feature Engineering
+5. Time Series Decomposition
+6. Forecasting
+7. Product Segmentation
+8. Anomaly Detection
+9. Model Evaluation
+10. Dashboard Development
+11. Deployment
+
+---
+
+# 📈 Current Project Status
+
+| Module | Status |
+|----------|----------|
+| Exploratory Data Analysis | ✅ Completed |
+| Time Series Decomposition | ✅ Completed |
+| Sales Forecasting | ✅ Completed |
+| Regional Forecasting | ✅ Completed |
+| Product Forecasting | ✅ Completed |
+| Anomaly Detection | ✅ Completed |
+| Product Segmentation | ✅ Completed |
+| Model Comparison | ✅ Completed |
+| Interactive Dashboard | ✅ Completed |
+| Streamlit Deployment | ✅ Completed |
+
+---
+
+# 🔮 Future Enhancements
+
+- Automatic model retraining for uploaded datasets
+- Authentication and user accounts
+- Export reports as PDF
+- Interactive filtering
+- Cloud database integration
+- Real-time forecasting
+- Automated scheduled predictions
+- AI-powered business recommendations
+
+---
+
+# 👨‍💻 Author
 
 **Karunya M**
 
-GitHub:
+GitHub
+
 https://github.com/karun-16
 
 ---
 
-# License
+# 📄 License
 
-This project is developed for educational and internship purposes.
+This project is developed for educational, research, and internship purposes.
+
+---
+
+# ⭐ Support
+
+If you found this project useful, consider giving the repository a ⭐ on GitHub.
