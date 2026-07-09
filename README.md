@@ -5,9 +5,6 @@ A comprehensive Machine Learning and Business Intelligence platform for retail s
 Built as part of an internship project, this application demonstrates a complete end-to-end data analytics workflow—from raw data preprocessing and machine learning model development to an interactive web dashboard deployed on Streamlit Community Cloud.
 
 ---
-
-# 🌐 Live Demo
-
 # 🌐 Live Demo
 
 <p align="center">
